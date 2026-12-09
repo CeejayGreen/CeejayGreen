@@ -1,4 +1,4 @@
-*Why it matters for a SOC: Attackers use PowerShell and CLI's heavily, as analysts we need to be able to read scripts quickly and spot suspicious ones.*
+<# Why it matters for a SOC: Attackers use PowerShell and CLI's heavily, as analysts we need to be able to read scripts quickly and spot suspicious ones. #>
 
 $threshold = 5
 
