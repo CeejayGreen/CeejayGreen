@@ -133,6 +133,7 @@ Full build notes, diagrams and screenshots will go in [`/home-lab`](./home-lab).
 |---|---|
 | Dec 2026 | Working through IT Foundation Skills: Windows administration, networking, databases, help desk methods. Started TryHackMe Pre Security. |
 | Nov 2026 | Started the Learning People Cyber Security Pathway. Built my study plan and project roadmap. |
+| Dec 2026 | Completed the PowerShell module in IT Foundation Skills: variables, comparison operators (-gt, -lt, -eq), if/elseif/else logic and basic cmdlets. Wrote my first security ./script:scripts/failed-logins.ps1
 
 ---
 
