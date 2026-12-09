@@ -101,7 +101,7 @@ Full build notes, diagrams and screenshots will go in [`/home-lab`](./home-lab).
 |---|---|---|
 | Hardware and OS | PC building, Windows | Windows administration, Linux command line |
 | Networking | Home networking basics | TCP/IP, OSI model, subnetting, DNS, DHCP |
-| Security tools | | Wireshark, Sysmon, SIEM (Splunk, Wazuh, Sentinel) |
+| Security tools | | Wireshark, Sysmon, SIEM (Splunk, Wazuh, Sentinel) [Failed login checker](./scripts/failed-logins.ps1) |
 | Query and scripting | Excel | PowerShell, Bash, SQL, SPL, KQL, Python basics |
 | Frameworks | | MITRE ATT&CK, Cyber Kill Chain, NIST incident response |
 | Professional | Report writing, stakeholder communication, data reporting | Incident documentation |
@@ -133,7 +133,7 @@ Full build notes, diagrams and screenshots will go in [`/home-lab`](./home-lab).
 |---|---|
 | Dec 2026 | Working through IT Foundation Skills: Windows administration, networking, databases, help desk methods. Started TryHackMe Pre Security. |
 | Nov 2026 | Started the Learning People Cyber Security Pathway. Built my study plan and project roadmap. |
-| Dec 2026 | Completed the PowerShell module in IT Foundation Skills: variables, comparison operators (-gt, -lt, -eq), if/elseif/else logic and basic cmdlets. Wrote my first security ./script:scripts/failed-logins.ps1
+| Dec 2026 | Completed the PowerShell module in IT Foundation Skills: variables, comparison operators (-gt, -lt, -eq), if/elseif/else logic and basic cmdlets. Wrote my first security script: [Failed login checker](./scripts/failed-logins.ps1)
 
 ---
 
